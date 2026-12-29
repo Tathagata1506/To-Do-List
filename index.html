@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <main class="todo-app">
+    <header class="app-header">
+      <h1>My To-Do List</h1>
+      <p>Keep track of your daily tasks. Saved automatically in your browser.</p>
+    </header>
+
+    <!-- Task Input Form -->
+    <form id="form" class="todo-form">
+      <input
+        type="text"
+        id="text"
+        placeholder="Write a new task and press Enter..."
+        autocomplete="off"
+        aria-label="New task"
+      >
+      <button type="submit" class="btn-add">Add</button>
+    </form>
+
+    <!-- Filter Controls -->
+    <div class="controls">
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="active">Active</button>
+        <button type="button" class="filter-btn" data-filter="done">Done</button>
+      </div>
+      <button type="button" id="clear-done" class="btn-clear">Clear completed</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="list" class="task-list"></ul>
+
+    <!-- Footer Counter -->
+    <footer class="app-footer">
+      <p id="count">0 left</p>
+    </footer>
+  </main>
+
+</body>
+</html>
